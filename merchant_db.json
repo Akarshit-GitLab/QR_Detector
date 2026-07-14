@@ -1,0 +1,8 @@
+{
+  "authorized_urls": [
+    "https://safe-pay.merchant.com/store1",
+    "https://safe-pay.merchant.com/checkout",
+    "https://my-trusted-shop.com",
+    "https://www.google.com"
+  ]
+}
